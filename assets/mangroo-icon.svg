@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="망루 MANGROO 아이콘">
+  <rect width="512" height="512" fill="#f3eee6"/>
+  <circle cx="256" cy="222" r="178" fill="#f6d9cc"/>
+  <path d="M0 512V348L84 296 168 350 256 306 344 350 428 292 512 344V512Z" fill="#8f3320" opacity=".2"/>
+  <g transform="translate(256 -8) scale(2.120)" fill="none" stroke="#2a2420" stroke-linecap="round">
+    <path d="M-38 118-49 210M38 118 49 210M-13 118-16 210M13 118 16 210" stroke-width="8"/>
+    <path d="M-43 156H43" stroke-width="6"/>
+    <path d="M-42 82H42V112H-42Z" fill="#f4c667" stroke="none"/>
+    <path d="M-40 80V112M-14 80V112M14 80V112M40 80V112" stroke-width="7" stroke-linecap="butt"/>
+    <path d="M-58 114H58" stroke-width="10"/>
+    <path d="M-15 40C-22 58-40 69-66 71-71 71-75 68-78 64-77 74-73 81-64 83H64C73 81 77 74 78 64 75 68 71 71 66 71 40 69 22 58 15 40Z" fill="#8f3320" stroke="none"/>
+    <path d="M-20 38H20" stroke-width="9"/>
+  </g>
+  <path d="M0 512V418L120 396 256 414 392 396 512 420V512Z" fill="#8f3320"/>
+</svg>
